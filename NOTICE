@@ -1,0 +1,7 @@
+SWE311 Lab 1 - Open-Source License Audit
+
+This project is licensed under the Apache License 2.0.
+
+This project uses third-party open-source software, including Express, Lodash, and mysql2. These dependencies are distributed under their respective licenses.
+
+Third-party copyright notices and license terms remain applicable to their respective packages.
